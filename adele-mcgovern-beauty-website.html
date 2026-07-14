@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Adele McGovern Beauty Salon — Spray Tans &amp; Beauty | Carlow, Ireland</title>
+<meta name="description" content="Adele McGovern Beauty Salon — 5-star beauty salon in Carlow. Flawless spray tans, facials, waxing, nails and pamper parties by Adele. Book your glow today." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bronze:#b5793f; --bronze-d:#8f5b2b; --bronze-dd:#5f3c1c; --caramel:#cf9a5c;
+  --gold:#d9b26a; --gold-d:#c1944a; --peach:#f3e0c8;
+  --cream:#faf4ea; --cream-2:#f1e5d3;
+  --ink:#3a2a1c; --muted:#8a7560; --line:rgba(143,91,43,.15);
+  --white:#fff; --shadow:0 22px 52px -22px rgba(95,60,28,.4); --radius:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Tenor Sans',Georgia,serif;font-weight:400;line-height:1.12;letter-spacing:.3px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:15px;padding:14px 28px;border-radius:999px;border:0;cursor:pointer;transition:.25s;font-family:'Nunito',sans-serif}
+.btn-primary{background:linear-gradient(135deg,var(--bronze),var(--bronze-d));color:#fff;box-shadow:0 14px 26px -12px rgba(181,121,63,.7)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 20px 34px -12px rgba(181,121,63,.85)}
+.btn-ghost{background:rgba(255,255,255,.85);color:var(--bronze-d);border:1.5px solid var(--line)}
+.btn-ghost:hover{background:#fff;transform:translateY(-3px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#3a2a05;box-shadow:0 14px 26px -12px rgba(217,178,106,.6)}
+.btn-gold:hover{transform:translateY(-3px)}
+
+header{position:sticky;top:0;z-index:60;backdrop-filter:blur(14px);background:rgba(250,244,234,.82);border-bottom:1px solid transparent;transition:.3s}
+header.scrolled{border-bottom:1px solid var(--line);background:rgba(250,244,234,.96)}
+nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{display:flex;align-items:center;gap:11px;font-family:'Tenor Sans';font-size:21px;color:var(--bronze-dd)}
+.logo .mark{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--bronze),var(--gold));display:grid;place-items:center;box-shadow:0 8px 18px -6px rgba(181,121,63,.6)}
+.logo small{display:block;font-family:'Nunito';font-size:9px;letter-spacing:.22em;color:var(--gold-d);font-weight:800;text-transform:uppercase;margin-top:-1px}
+.navlinks{display:flex;align-items:center;gap:30px}
+.navlinks a{font-weight:600;font-size:15px;color:var(--ink);opacity:.82;transition:.2s}
+.navlinks a:hover{opacity:1;color:var(--bronze-d)}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.menu-btn{display:none;background:none;border:0;cursor:pointer}
+@media(max-width:900px){.navlinks{display:none}.menu-btn{display:block}}
+
+.hero{position:relative;padding:66px 0 90px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:-2;background:
+  radial-gradient(58% 58% at 84% 8%,rgba(207,154,92,.3),transparent 62%),
+  radial-gradient(48% 48% at 8% 42%,rgba(217,178,106,.2),transparent 60%)}
+.sun{position:absolute;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgba(217,178,106,.5),transparent 68%);animation:glow 7s ease-in-out infinite}
+@keyframes glow{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(1.12);opacity:.75}}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);padding:8px 15px;border-radius:999px;font-weight:700;font-size:13px;color:var(--bronze-d);box-shadow:var(--shadow);margin-bottom:22px}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+h1{font-size:clamp(44px,6.4vw,68px);color:var(--bronze-dd)}
+h1 em{font-style:italic;color:var(--bronze)}
+.hero p.lead{font-size:19px;color:var(--muted);margin:20px 0 30px;max-width:520px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:32px;margin-top:40px;flex-wrap:wrap}
+.hero-stats .n{font-family:'Tenor Sans';font-size:32px;color:var(--bronze-dd)}
+.hero-stats .l{font-size:13px;color:var(--muted);font-weight:600}
+.stars{color:var(--gold-d);letter-spacing:2px}
+
+.hero-card{background:#fff;border-radius:28px;padding:11px;box-shadow:var(--shadow);position:relative;transform:rotate(1.5deg);transition:.4s}
+.hero-card:hover{transform:rotate(0)}
+.hero-card .photo{height:330px;border-radius:22px;background:linear-gradient(150deg,var(--bronze-dd),var(--bronze) 55%,var(--gold));position:relative;overflow:hidden;display:grid;place-items:center}
+.hero-card .photo .cta-emoji{font-size:82px;filter:drop-shadow(0 12px 22px rgba(0,0,0,.22))}
+.hero-card .cap{display:flex;align-items:center;justify-content:space-between;padding:16px 14px 10px}
+.hero-card .cap .who{font-weight:800}
+.hero-card .cap .rev{font-size:13px;color:var(--muted)}
+.badge-float{position:absolute;background:#fff;border-radius:16px;padding:12px 15px;box-shadow:var(--shadow);font-weight:700;font-size:13px;display:flex;align-items:center;gap:9px}
+.badge-float.b1{bottom:-18px;left:-18px;color:var(--bronze-d)}
+.badge-float.b2{top:20px;right:-16px;color:var(--gold-d)}
+.badge-float .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--peach)}
+
+.trust{background:var(--bronze-dd);color:#f3e2ca;padding:16px 0;overflow:hidden;white-space:nowrap}
+.trust-track{display:inline-flex;gap:48px;animation:marq 24s linear infinite;font-weight:600;font-size:14px}
+.trust-track span{opacity:.9;display:inline-flex;gap:10px;align-items:center}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+section{padding:90px 0}
+.sec-head{text-align:center;max-width:660px;margin:0 auto 54px}
+.sec-head .kick{color:var(--gold-d);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:12px}
+.sec-head h2{font-size:clamp(34px,4.6vw,50px);color:var(--bronze-dd);margin:12px 0}
+.sec-head p{color:var(--muted);font-size:17px}
+
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px;transition:.3s;position:relative;overflow:hidden}
+.svc:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:var(--caramel)}
+.svc .ic{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,var(--peach),#fff);display:grid;place-items:center;margin-bottom:18px;font-size:26px;border:1px solid var(--line)}
+.svc h3{font-size:23px;color:var(--bronze-dd);margin-bottom:8px}
+.svc p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.svc .price{font-weight:800;color:var(--bronze-d);font-size:14px}
+.svc .price small{color:var(--muted);font-weight:600}
+.svc .tag{position:absolute;top:18px;right:18px;background:var(--gold);color:#3a2a05;font-size:10px;font-weight:800;letter-spacing:.06em;padding:5px 10px;border-radius:999px;text-transform:uppercase}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media(max-width:900px){.about{grid-template-columns:1fr}}
+.about-visual{background:linear-gradient(150deg,var(--bronze-d),var(--bronze-dd));border-radius:26px;padding:46px;color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.about-visual h3{font-size:32px;margin-bottom:14px;color:var(--peach)}
+.about-visual .quote{font-family:'Tenor Sans';font-style:italic;font-size:21px;opacity:.97;border-left:3px solid var(--gold);padding-left:18px;margin:22px 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.26);padding:8px 14px;border-radius:999px;font-weight:600;font-size:13px}
+.about-txt h2{font-size:clamp(30px,4.2vw,46px);color:var(--bronze-dd);margin-bottom:16px}
+.about-txt p{color:var(--muted);margin-bottom:16px;font-size:16px}
+.feat{display:flex;gap:14px;margin-bottom:16px}
+.feat .fic{flex:0 0 44px;height:44px;border-radius:50%;background:var(--peach);display:grid;place-items:center;color:var(--bronze-d);font-weight:800}
+.feat b{display:block;color:var(--ink)}
+.feat span{color:var(--muted);font-size:14px}
+
+.reviews{background:linear-gradient(180deg,#fff,var(--cream))}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:900px){.rev-grid{grid-template-columns:1fr}}
+.rev-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 12px 32px -24px rgba(95,60,28,.4)}
+.rev-card .stars{font-size:17px;margin-bottom:12px}
+.rev-card p{font-size:15px;color:var(--ink);margin-bottom:16px}
+.rev-card .reply{background:var(--peach);border-radius:12px;padding:12px 14px;font-size:13px;color:var(--bronze-d);margin-bottom:16px}
+.rev-card .reply b{color:var(--bronze-dd)}
+.rev-card .who{display:flex;align-items:center;gap:12px}
+.rev-card .av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--bronze),var(--gold));display:grid;place-items:center;color:#fff;font-weight:800}
+.rev-card .who b{font-size:15px}
+.rev-card .who span{font-size:12px;color:var(--muted)}
+.rev-summary{text-align:center;margin-bottom:42px}
+.rev-summary .big{font-family:'Tenor Sans';font-size:64px;color:var(--bronze-dd);line-height:1}
+.rev-tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.rev-tags .t{background:#fff;border:1px solid var(--line);color:var(--bronze-d);font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px}
+
+.book{background:linear-gradient(150deg,var(--bronze-dd),var(--bronze-d));color:#f3e2ca;position:relative;overflow:hidden}
+.book .wrap{position:relative;z-index:2}
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+@media(max-width:900px){.book-grid{grid-template-columns:1fr}}
+.book-left h2{font-size:clamp(32px,4.6vw,50px);color:#fff;margin-bottom:16px}
+.book-left h2 em{font-style:italic;color:var(--gold)}
+.book-left p{opacity:.88;margin-bottom:26px;font-size:16px}
+.book-info{display:flex;flex-direction:column;gap:16px}
+.book-info .row{display:flex;gap:14px;align-items:center}
+.book-info .ic{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.12);display:grid;place-items:center;flex:0 0 46px}
+.book-info b{display:block;color:#fff}
+.book-info span{opacity:.84;font-size:14px}
+.form{background:#fff;border-radius:24px;padding:34px;color:var(--ink);box-shadow:var(--shadow)}
+.form h3{color:var(--bronze-dd);font-size:26px;margin-bottom:6px}
+.form .sub{color:var(--muted);font-size:14px;margin-bottom:22px}
+.fg{margin-bottom:16px}
+.fg label{display:block;font-weight:700;font-size:13px;margin-bottom:7px}
+.fg input,.fg select,.fg textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:15px;background:var(--cream);transition:.2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{outline:0;border-color:var(--bronze);background:#fff;box-shadow:0 0 0 4px rgba(181,121,63,.14)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:520px){.frow{grid-template-columns:1fr}}
+.form .btn{width:100%;justify-content:center;margin-top:8px}
+.form .err{color:#dc2626;font-size:12px;font-weight:700;margin-top:5px;display:none}
+.confirm{display:none;text-align:center;padding:12px 0}
+.confirm .check{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--bronze),var(--gold));display:grid;place-items:center;margin:0 auto 18px;color:#fff;font-size:40px;animation:pop .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.confirm h3{color:var(--bronze-dd);font-size:26px;margin-bottom:10px}
+.confirm .summary{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:16px;text-align:left;font-size:14px;margin:16px 0}
+.confirm .summary div{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed var(--line)}
+.confirm .summary div:last-child{border:0}
+.confirm .summary span:first-child{color:var(--muted);font-weight:600}
+.confirm .summary span:last-child{font-weight:700;text-align:right}
+
+footer{background:#2c1e12;color:#c9b199;padding:60px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+@media(max-width:900px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-family:'Nunito';font-weight:800;margin-bottom:16px;font-size:14px}
+footer a,footer p{color:#bd9f83;font-size:14px;display:block;margin-bottom:9px;transition:.2s}
+footer a:hover{color:#fff}
+.foot-logo{display:flex;align-items:center;gap:11px;font-family:'Tenor Sans';font-size:20px;color:#fff;margin-bottom:14px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;text-align:center;font-size:13px;color:#9a8168}
+.foot-bottom a{color:var(--gold);font-weight:600;display:inline}
+.foot-bottom a:hover{color:#fff}
+
+.chat-fab{position:fixed;bottom:24px;right:24px;z-index:90;width:64px;height:64px;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(135deg,var(--bronze),var(--bronze-d));box-shadow:0 16px 34px -10px rgba(181,121,63,.7);display:grid;place-items:center;transition:.3s;animation:pulse 2.6s infinite}
+.chat-fab:hover{transform:scale(1.08)}
+@keyframes pulse{0%{box-shadow:0 16px 34px -10px rgba(181,121,63,.7),0 0 0 0 rgba(181,121,63,.45)}70%{box-shadow:0 16px 34px -10px rgba(181,121,63,.7),0 0 0 16px rgba(181,121,63,0)}100%{box-shadow:0 16px 34px -10px rgba(181,121,63,.7),0 0 0 0 rgba(181,121,63,0)}}
+.chat-panel{position:fixed;bottom:100px;right:24px;z-index:91;width:380px;max-width:calc(100vw - 40px);height:560px;max-height:calc(100vh - 140px);background:#fff;border-radius:24px;box-shadow:0 30px 70px -20px rgba(95,60,28,.5);display:flex;flex-direction:column;overflow:hidden;transform:translateY(20px) scale(.96);opacity:0;pointer-events:none;transition:.3s}
+.chat-panel.open{transform:none;opacity:1;pointer-events:auto}
+.chat-head{background:linear-gradient(135deg,var(--bronze-d),var(--bronze-dd));color:#fff;padding:18px 20px;display:flex;align-items:center;gap:12px}
+.chat-head .av{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;font-size:22px;position:relative}
+.chat-head .av::after{content:"";position:absolute;bottom:1px;right:1px;width:11px;height:11px;border-radius:50%;background:#4ade80;border:2px solid var(--bronze-d)}
+.chat-head b{font-size:16px}
+.chat-head span{font-size:12px;opacity:.85}
+.chat-head .x{margin-left:auto;background:rgba(255,255,255,.15);border:0;color:#fff;width:32px;height:32px;border-radius:9px;cursor:pointer;font-size:18px}
+.chat-body{flex:1;overflow-y:auto;padding:18px;background:var(--cream);display:flex;flex-direction:column;gap:12px}
+.msg{max-width:82%;padding:11px 15px;border-radius:16px;font-size:14px;line-height:1.5;animation:msgin .3s ease}
+@keyframes msgin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.msg.bot{background:#fff;border:1px solid var(--line);border-bottom-left-radius:5px;align-self:flex-start;box-shadow:0 4px 12px -8px rgba(95,60,28,.3)}
+.msg.user{background:linear-gradient(135deg,var(--bronze),var(--bronze-d));color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
+.msg.bot b{color:var(--bronze-d)}.msg.bot a{color:var(--bronze-d);font-weight:700}
+.quick{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 12px;background:var(--cream)}
+.quick button{background:#fff;border:1.5px solid var(--line);color:var(--bronze-d);font-weight:600;font-size:12.5px;padding:8px 13px;border-radius:999px;cursor:pointer;transition:.2s;font-family:inherit}
+.quick button:hover{background:var(--bronze);color:#fff;border-color:var(--bronze)}
+.chat-input{display:flex;gap:8px;padding:14px;border-top:1px solid var(--line);background:#fff}
+.chat-input input{flex:1;padding:12px 15px;border:1.5px solid var(--line);border-radius:999px;font-family:inherit;font-size:14px}
+.chat-input input:focus{outline:0;border-color:var(--bronze)}
+.chat-input button{width:44px;height:44px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--bronze),var(--bronze-d));color:#fff;cursor:pointer;display:grid;place-items:center;flex:0 0 44px}
+.typing{display:flex;gap:4px;padding:14px 16px}
+.typing span{width:7px;height:7px;border-radius:50%;background:var(--muted);animation:blink 1.2s infinite}
+.typing span:nth-child(2){animation-delay:.2s}.typing span:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,60%,100%{opacity:.3}30%{opacity:1}}
+
+.reveal{opacity:0;transform:translateY(28px);transition:.7s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top">
+        <span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" stroke-linecap="round"/></svg></span>
+        <span>Adele McGovern<small>Beauty Salon</small></span>
+      </a>
+      <div class="navlinks">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#book">Book</a>
+      </div>
+      <div class="nav-cta">
+        <a href="tel:+353852202744" class="btn btn-ghost">📞 085 220 2744</a>
+        <a href="#book" class="btn btn-primary">Book Now</a>
+      </div>
+      <button class="menu-btn" onclick="document.querySelector('.navlinks').style.display=(this._o?'none':'flex');this._o=!this._o;">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5f3c1c" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="sun" style="width:180px;height:180px;top:8%;right:6%"></div>
+  <div class="sun" style="width:90px;height:90px;top:60%;left:8%;animation-delay:1.4s"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> 5.0 ★ Beauty Salon · Carlow, Ireland</div>
+        <h1>Your glow,<br><em>perfected.</em></h1>
+        <p class="lead">Adele McGovern Beauty Salon is your Carlow home of flawless spray tans, relaxing treatments and pamper days — all with Adele's kind, professional touch.</p>
+        <div class="hero-cta">
+          <a href="#book" class="btn btn-primary">🌞 Book Your Glow</a>
+          <a href="#services" class="btn btn-ghost">View Menu</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="n">5.0 ★</div><div class="l">16 Google Reviews</div></div>
+          <div><div class="n">Kind</div><div class="l">&amp; professional</div></div>
+          <div><div class="n">Great</div><div class="l">value treatments</div></div>
+        </div>
+      </div>
+      <div style="position:relative">
+        <div class="hero-card">
+          <div class="photo"><div class="cta-emoji">🌞</div></div>
+          <div class="cap">
+            <div><div class="who">Adele McGovern Beauty</div><div class="rev">Beauty salon · Tullow St, Carlow</div></div>
+            <div class="stars">★★★★★</div>
+          </div>
+          <div class="badge-float b1"><span class="ic">👩</span> By Adele McGovern</div>
+          <div class="badge-float b2"><span class="ic">🌞</span> Flawless spray tans</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="trust-track">
+    <span>🌞 Flawless Spray Tans</span><span>💆 Relaxing Facials</span><span>💅 Nails &amp; Waxing</span><span>🎉 Pamper Parties</span><span>👩 By Adele</span><span>⭐ Perfect 5.0 Rating</span><span>📍 Carlow, Ireland</span>
+    <span>🌞 Flawless Spray Tans</span><span>💆 Relaxing Facials</span><span>💅 Nails &amp; Waxing</span><span>🎉 Pamper Parties</span><span>👩 By Adele</span><span>⭐ Perfect 5.0 Rating</span><span>📍 Carlow, Ireland</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kick">The Menu</div>
+      <h2>Treatments to make you glow</h2>
+      <p>Sun-kissed tans and relaxing beauty treatments in a warm, welcoming Carlow salon.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal"><span class="tag">Signature</span><div class="ic">🌞</div><h3>Spray Tan</h3><p>A flawless, natural-looking glow for holidays, weddings and big nights out — applied with care.</p><div class="price">from €25</div></div>
+      <div class="svc reveal"><div class="ic">💆</div><h3>Facials</h3><p>Relaxing, results-driven facials to cleanse, brighten and leave your skin glowing.</p><div class="price">from €45</div></div>
+      <div class="svc reveal"><div class="ic">💅</div><h3>Nails</h3><p>Manicures, gel and shellac in gorgeous colours — neat, long-lasting and lovely.</p><div class="price">from €25</div></div>
+      <div class="svc reveal"><div class="ic">🌸</div><h3>Waxing &amp; Tinting</h3><p>Smooth waxing plus brow &amp; lash tinting to keep you polished and put-together.</p><div class="price">from €12</div></div>
+      <div class="svc reveal"><div class="ic">👁️</div><h3>Brows &amp; Lashes</h3><p>Brow shaping, tints and lash treatments to frame your face beautifully.</p><div class="price">from €15</div></div>
+      <div class="svc reveal"><span class="tag">Group Fun</span><div class="ic">🎉</div><h3>Pamper Parties</h3><p>Book a group pampering session for hens, birthdays and staycations — relax together.</p><div class="price">custom <small>package</small></div></div>
+    </div>
+    <p style="text-align:center;color:var(--muted);font-size:13px;margin-top:24px">Sample prices for this demo — final pricing confirmed at booking. Ask Adele about group packages.</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="background:linear-gradient(180deg,var(--cream),#fff)">
+  <div class="wrap">
+    <div class="about">
+      <div class="about-visual reveal">
+        <h3>Meet Adele 🌞</h3>
+        <p style="opacity:.9">The kind, professional face behind the salon — Adele makes every client feel welcome, relaxed and glowing.</p>
+        <div class="quote">"Adele is such a kind and professional person. My experience was amazing — I will definitely be going back to her 😊"</div>
+        <div class="chips">
+          <span class="chip">⭐ 5.0 Rated</span>
+          <span class="chip">🤍 Kind &amp; Caring</span>
+          <span class="chip">💛 Great Value</span>
+          <span class="chip">📍 Tullow St, Carlow</span>
+        </div>
+      </div>
+      <div class="about-txt reveal">
+        <h2>A warm welcome, every time</h2>
+        <p>Adele McGovern Beauty Salon on Tullow Street is where Carlow comes to relax, refresh and glow. From a quick spray tan before a night out to a full pamper day with the girls, Adele looks after every client with genuine care — and it shows in every review.</p>
+        <div class="feat"><div class="fic">✓</div><div><b>So kind &amp; professional</b><span>Clients describe Adele as sweet, welcoming and lovely to deal with.</span></div></div>
+        <div class="feat"><div class="fic">✓</div><div><b>Great value</b><span>Beautiful treatments at a price that keeps clients coming back.</span></div></div>
+        <div class="feat"><div class="fic">✓</div><div><b>Relaxing experience</b><span>"She really made our little staycation more relaxed."</span></div></div>
+        <a href="#book" class="btn btn-gold" style="margin-top:8px">Book with Adele</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <div class="rev-summary reveal">
+      <div class="big">5.0</div>
+      <div class="stars" style="font-size:26px">★★★★★</div>
+      <p style="color:var(--muted)">A perfect score across 16 Google reviews</p>
+      <div class="rev-tags"><span class="t">🌞 spray tan</span><span class="t">🤍 professional</span><span class="t">💛 great value</span><span class="t">😊 kind</span></div>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"I got a spray tan done by Adele and she is such a kind and professional person. I will definitely be going back to her 😊"</p>
+        <div class="who"><div class="av">B</div><div><b>Belle MacCarthy</b><span>Google Review</span></div></div>
+      </div>
+      <div class="rev-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"What a lovely lady from meeting. Very professional 👏 The experience was amazing."</p>
+        <div class="reply"><b>Adele replied:</b> "Many thanks for your lovely review Siobhan, lovely to meet you. Delighted that you're happy."</div>
+        <div class="who"><div class="av">S</div><div><b>Siobhan Myles Nolan</b><span>Local Guide · Google</span></div></div>
+      </div>
+      <div class="rev-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Absolutely loved our treatments. Adele is super sweet, so professional and at a great cost. She really made our little staycation more relaxed."</p>
+        <div class="reply"><b>Adele replied:</b> "Many thanks Jade, was my pleasure and so lovely to meet you both x"</div>
+        <div class="who"><div class="av">J</div><div><b>Jade Ward</b><span>Local Guide · Google</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="book" class="book">
+  <div class="wrap">
+    <div class="book-grid">
+      <div class="book-left reveal">
+        <h2>Book your <em>glow</em></h2>
+        <p>Choose your treatment and preferred time — Adele will confirm your appointment. Booking a pamper party? Just let us know!</p>
+        <div class="book-info">
+          <div class="row"><div class="ic">📞</div><div><b>Call or text</b><span>+353 85 220 2744</span></div></div>
+          <div class="row"><div class="ic">📍</div><div><b>Salon</b><span>Presentation Place, 2 Tullow St, Carlow, R93 CC02</span></div></div>
+          <div class="row"><div class="ic">🕘</div><div><b>Hours</b><span>Open from 9:00 AM · by appointment</span></div></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="form">
+          <form id="bookForm" novalidate>
+            <h3>Request an Appointment</h3>
+            <div class="sub">Tell us what you'd like and we'll confirm your slot.</div>
+            <div class="frow">
+              <div class="fg"><label>Full Name*</label><input id="f_name" placeholder="Your name"><div class="err" id="e_name">Please enter your name</div></div>
+              <div class="fg"><label>Phone*</label><input id="f_phone" placeholder="085 123 4567"><div class="err" id="e_phone">Please enter a valid phone</div></div>
+            </div>
+            <div class="fg"><label>Email</label><input id="f_email" placeholder="you@email.com"></div>
+            <div class="frow">
+              <div class="fg"><label>Treatment*</label>
+                <select id="f_service"><option value="">Choose a treatment…</option><option>Spray Tan</option><option>Facial</option><option>Nails</option><option>Waxing / Tinting</option><option>Brows &amp; Lashes</option><option>Pamper Party (group)</option></select>
+                <div class="err" id="e_service">Please choose a treatment</div>
+              </div>
+              <div class="fg"><label>First time?</label><select id="f_freq"><option>First visit</option><option>Returning client</option></select></div>
+            </div>
+            <div class="fg"><label>Preferred Date</label><input type="date" id="f_date"></div>
+            <div class="fg"><label>Notes</label><textarea id="f_notes" rows="2" placeholder="Occasion, group size, anything we should know…"></textarea></div>
+            <button type="submit" class="btn btn-primary">Request Appointment →</button>
+          </form>
+          <div class="confirm" id="confirm">
+            <div class="check">✓</div>
+            <h3>Thank you, <span id="c_name">lovely</span>!</h3>
+            <p style="color:var(--muted)">Your request is in. Here's what you asked for — Adele will confirm your slot shortly. 🌞</p>
+            <div class="summary" id="c_summary"></div>
+            <p style="font-size:13px;color:var(--muted)">Prefer to talk now? Call or text <b>085 220 2744</b>.</p>
+            <button class="btn btn-ghost" onclick="resetForm()" style="margin-top:6px">Book Another</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" style="width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--bronze),var(--gold));display:grid;place-items:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2" stroke-linecap="round"/></svg></span> Adele McGovern Beauty</div>
+        <p>A 5-star beauty salon on Tullow Street, Carlow. Flawless spray tans, relaxing treatments and pamper days — with Adele's kind, professional touch.</p>
+        <p>👩 By Adele McGovern &nbsp;·&nbsp; ⭐ 5.0 on Google</p>
+      </div>
+      <div><h4>TREATMENTS</h4><a href="#services">Spray Tan</a><a href="#services">Facials</a><a href="#services">Pamper Parties</a><a href="#book">Book Now</a></div>
+      <div><h4>GET IN TOUCH</h4><a href="tel:+353852202744">📞 +353 85 220 2744</a><p>📍 2 Tullow St, Carlow, R93 CC02</p><p>🕘 Open from 9:00 AM</p></div>
+    </div>
+    <div class="foot-bottom">© <span id="yr"></span> Adele McGovern Beauty Salon · Carlow, Ireland &nbsp;·&nbsp; Designed and developed by <a href="https://hubofecom.com" target="_blank" rel="noopener">hubofecom</a></div>
+  </div>
+</footer>
+
+<!-- CHAT -->
+<button class="chat-fab" id="chatFab" aria-label="Open chat">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-8.9 8.4 8.5 8.5 0 0 1-3.6-.8L3 21l1.9-5.5A8.38 8.38 0 0 1 21 11.5z"/></svg>
+</button>
+<div class="chat-panel" id="chatPanel">
+  <div class="chat-head">
+    <div class="av">🌞</div>
+    <div><b>Goldie</b><br><span>Adele McGovern Beauty · online</span></div>
+    <button class="x" id="chatClose">×</button>
+  </div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="quick" id="quickReplies">
+    <button data-q="What treatments do you offer?">Treatments</button>
+    <button data-q="How much is a spray tan?">Pricing</button>
+    <button data-q="What are your opening hours?">Hours</button>
+    <button data-q="Do you do pamper parties?">Pamper parties</button>
+    <button data-q="I want to book an appointment">Book now</button>
+  </div>
+  <div class="chat-input">
+    <input id="chatInput" placeholder="Type your message…" autocomplete="off">
+    <button id="chatSend" aria-label="Send"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
+  </div>
+</div>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+addEventListener('scroll',()=>document.querySelector('header').classList.toggle('scrolled',scrollY>20));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const d=document.getElementById('f_date'); if(d)d.min=new Date().toISOString().split('T')[0];
+
+const form=document.getElementById('bookForm');
+function fail(id,c){document.getElementById(id).style.display=c?'block':'none';return c;}
+form.addEventListener('submit',ev=>{
+  ev.preventDefault();
+  const name=f_name.value.trim(),phone=f_phone.value.trim(),service=f_service.value;let bad=false;
+  bad=fail('e_name',!name)||bad;bad=fail('e_phone',phone.replace(/\D/g,'').length<7)||bad;bad=fail('e_service',!service)||bad;
+  if(bad)return;
+  const rows={'Name':name,'Phone':phone,'Email':f_email.value.trim()||'—','Treatment':service,'Client':f_freq.value,'Date':f_date.value||'Flexible'};
+  let h='';for(const k in rows)h+=`<div><span>${k}</span><span>${rows[k]}</span></div>`;
+  c_summary.innerHTML=h;c_name.textContent=name.split(' ')[0];
+  form.style.display='none';document.getElementById('confirm').style.display='block';
+});
+function resetForm(){form.reset();form.style.display='block';document.getElementById('confirm').style.display='none';}
+
+const fab=document.getElementById('chatFab'),panel=document.getElementById('chatPanel'),body=document.getElementById('chatBody'),input=document.getElementById('chatInput');
+let greeted=false;
+function openChat(){panel.classList.add('open');fab.style.display='none';if(!greeted){greeted=true;botSay("Hi lovely! 🌞 I'm <b>Goldie</b>, Adele's assistant. I can help with treatments, pricing, hours or booking. What can I do for you?");}input.focus();}
+function closeChat(){panel.classList.remove('open');fab.style.display='grid';}
+fab.onclick=openChat;document.getElementById('chatClose').onclick=closeChat;
+function addMsg(t,w){const m=document.createElement('div');m.className='msg '+w;m.innerHTML=t;body.appendChild(m);body.scrollTop=body.scrollHeight;}
+function userSay(t){addMsg(t,'user');}function botSay(t){addMsg(t,'bot');}
+function botTyping(cb){const t=document.createElement('div');t.className='msg bot typing';t.innerHTML='<span></span><span></span><span></span>';body.appendChild(t);body.scrollTop=body.scrollHeight;setTimeout(()=>{t.remove();cb();},650+Math.random()*450);}
+const KB=[
+ {k:['service','offer','treatment','do you','types','menu','what do'],a:"Our treatments include 🌞 <b>Spray tans</b>, 💆 <b>facials</b>, 💅 <b>nails</b>, 🌸 <b>waxing &amp; tinting</b>, 👁️ <b>brows &amp; lashes</b> and 🎉 <b>pamper parties</b>. Want to book?"},
+ {k:['price','cost','much','rate','fee','€','euro','how much'],a:"Sample prices: Spray tan from <b>€25</b>, facials from <b>€45</b>, nails from <b>€25</b>, waxing/tinting from <b>€12</b>. Great value — confirmed at booking! 🌞"},
+ {k:['tan','spray','glow','bronze','holiday','wedding'],a:"Our <b>spray tans</b> 🌞 give a flawless, natural glow — perfect for holidays, weddings and nights out. From €25. Want to book one?"},
+ {k:['facial','skin','wax','tint','brow','lash','nail'],a:"Yes — we offer <b>facials, nails, waxing &amp; tinting, and brow/lash treatments</b> 💆💅. From €12. Shall I set up a booking?"},
+ {k:['party','group','pamper','hen','birthday','staycation','friends'],a:"Absolutely! 🎉 <b>Pamper parties</b> are one of our specialties — perfect for hens, birthdays and staycations. Tell us your group size and date and we'll build a package!"},
+ {k:['hour','open','time','when','close','appointment','availab'],a:"We're open <b>from 9:00 AM</b> by appointment 🕘. Let me help you book a slot!"},
+ {k:['book','appointment','reserve','slot','get started'],a:"Lovely! 🎉 The easiest way is our quick form — <a href='#book' onclick='closeChat()'>tap here to book</a> — or call/text <b>085 220 2744</b>."},
+ {k:['where','location','address','area','carlow','tullow','salon','find'],a:"We're at <b>Presentation Place, 2 Tullow St, Carlow</b> (R93 CC02) 📍 — right in town!"},
+ {k:['who','about','adele','owner'],a:"The salon is run by <b>Adele McGovern</b> 👩 — kind, professional and lovely to deal with, with a perfect 5.0 rating. Clients always come back!"},
+ {k:['phone','call','number','contact','text','reach'],a:"Call or text Adele anytime at <b>📞 +353 85 220 2744</b> 🌞"},
+ {k:['review','rating','star','good'],a:"We hold a perfect <b>5.0★ across 16 Google reviews</b> ⭐ — clients love Adele's kind, professional touch and great value."},
+ {k:['hi','hello','hey','morning','afternoon'],a:"Hi lovely! 👋 Looking for treatments, pricing, hours, or ready to book?"},
+ {k:['thank','thanks','great','perfect','lovely'],a:"You're so welcome! 🌞 Anything else — or shall I help you book with Adele?"}
+];
+function reply(t){t=t.toLowerCase();let best=null,s=0;for(const i of KB){let c=0;for(const k of i.k)if(t.includes(k))c++;if(c>s){s=c;best=i;}}botSay(best&&s>0?best.a:"Happy to help! 😊 I can cover <b>treatments</b>, <b>pricing</b>, <b>hours</b>, <b>pamper parties</b>, our <b>location</b>, or <b>booking</b>. Or call <b>085 220 2744</b>.");}
+function send(t){t=(t||input.value).trim();if(!t)return;userSay(t);input.value='';botTyping(()=>reply(t));}
+document.getElementById('chatSend').onclick=()=>send();
+input.addEventListener('keydown',e=>{if(e.key==='Enter')send();});
+document.querySelectorAll('#quickReplies button').forEach(b=>b.onclick=()=>send(b.dataset.q));
+</script>
+</body>
+</html>
